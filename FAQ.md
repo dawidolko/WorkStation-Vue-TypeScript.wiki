@@ -9,8 +9,8 @@ Vite's default, `http://localhost:5173`. Cypress expects that address as its `ba
 ### How do I add a new component to the setup?
 Add it to `src/data/WorkStation-data.ts` (types in `component-types.ts`). Category and component routes are generated from the data by `route-utils.ts`. Add its title and description to `src/routes-meta.json` if it needs its own route metadata.
 
-### The README mentions Unhead. Where is it?
-It is not used. `@unhead/vue` is not in `package.json`; titles and descriptions come from `src/routes-meta.json`, set by `Router.afterEach` on navigation and written into static HTML by the prerender step. The `meta.ts` files listed in the README do not exist in `src/data/` either.
+### Where do the page titles come from?
+Titles and descriptions come from `src/routes-meta.json`, set by `Router.afterEach` on navigation and written into static HTML by the prerender step.
 
 ### Is there a lint script?
 No. ESLint and Prettier plugins are in `devDependencies`, but there is no `lint` script and no ESLint config file in the repository root.
