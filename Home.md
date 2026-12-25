@@ -1,5 +1,7 @@
 # WorkStation
 
+![WorkStation: a picture of the project above a band with its logo, its name and workstation.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/WorkStation-Vue-TypeScript/images/banner.jpg)
+
 WorkStation is an interactive showcase of a real gaming and work setup, built as a Vue 3 + TypeScript single-page application. The setup is split into six hardware categories (PC, laptop, monitors, peripherals, audio and workspace), each with a category page, per-component detail pages, a photo gallery and technical specifications.
 
 Every component is described once in `src/data/WorkStation-data.ts` and rendered through generated routes. After the Vite build, a prerender step writes real HTML for every route so crawlers get the title, description and content in the first response.
@@ -17,6 +19,10 @@ Every component is described once in `src/data/WorkStation-data.ts` and rendered
 - Scroll restoration on back navigation
 - Self-hosted Manrope font and an accessibility panel
 - WebP image conversion scripts for product photos
+
+![Landing page of WorkStation with the heading Ultimate Gaming Setup and a photo of the equipment shelves](https://raw.githubusercontent.com/dawidolko/WorkStation-Vue-TypeScript/main/docs/screenshots/home.webp)
+
+![Setup overview with the category tiles for monitors and peripherals](https://raw.githubusercontent.com/dawidolko/WorkStation-Vue-TypeScript/main/docs/screenshots/setup.webp)
 
 ## Tech stack
 
